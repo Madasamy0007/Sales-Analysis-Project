@@ -37,7 +37,7 @@ This project focuses on analyzing sales data and visualizing business performanc
 
 ## Dashboard Preview
 
-![Sales Dashboard](Screenshots/Dashboard.png)
+![Sales Dashboard](Sales-Dashboard.png)
 
 ## Key Skills
 - Data Cleaning
@@ -55,6 +55,7 @@ Developed a sales analysis dashboard to visualize business performance, understa
 ## Author
 
 Madasamy P
+
 Aspiring Data Analyst
 
 GitHub: [@Madasamy0007](https://github.com/Madasamy0007)
